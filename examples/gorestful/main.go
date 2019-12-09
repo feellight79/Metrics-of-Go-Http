@@ -46,7 +46,7 @@ func main() {
 	// Serve our handler.
 	go func() {
 		log.Printf("server listening at %s", srvAddr)
-		if err := http.ListenAndServe(":8080", c); err != nil {
+		if err := http.ListenAndServe(srvAddr, c); err != nil {
 			log.Panicf("error while serving: %s", err)
 		}
 	}()
